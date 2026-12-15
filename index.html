@@ -25,8 +25,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,100..125,400..900;1,100..125,400..900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="css/style.css?v=reg3">
-<link rel="stylesheet" href="css/fuerza.css?v=turn5">
+<link rel="stylesheet" href="css/style.css?v=call1">
+<link rel="stylesheet" href="css/fuerza.css?v=call2">
 <link rel="preload" as="fetch" href="assets/frames/arrival/full/0001.webp" crossorigin="anonymous">
 <script defer src="js/vendor/gsap.min.js"></script>
 <script defer src="js/vendor/ScrollTrigger.min.js"></script>
@@ -199,7 +199,7 @@
    "name": "Do I need an appointment?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes, work is by appointment. Book online or call or text (914) 996-5146. Hours: [HOURS]."
+    "text": "Yes, work is by appointment. Call or text to book: (914) 996-5146. Hours: [HOURS]."
    }
   }
  ]
@@ -241,7 +241,7 @@
   <nav class="nav__links" id="navLinks" aria-label="Main">
     <a href="#wash">Wash</a><a href="#interior">Interior</a><a href="#tint">Tint</a><a href="#wrap">Wrap</a><a href="#ppf">PPF</a><a href="#pricing">Pricing</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#about">About</a>
   </nav>
-  <a class="btn btn--film magnetic" href="#book" data-cursor="Book"><span>Book now</span></a>
+  <div class="nav__cta"><a class="btn btn--film magnetic" href="tel:+19149965146" data-cursor="Call"><span>Call (914) 996-5146</span></a><a class="btn btn--ghost magnetic" href="sms:+19149965146" data-cursor="Text"><span>Text for a quote</span></a></div>
   <button class="nav__menu" id="navMenu" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
 </header>
 
@@ -262,10 +262,10 @@
     <div class="hero__inner">
       <h1 class="eyebrow mono" data-scramble>Auto Detailing, Ceramic Coating &amp; Window Tint in Port Chester, NY</h1>
       <p class="hero__title"><span class="line chrome-text" data-split>Shine is</span><span class="line film-text" data-split>fuerza.</span></p>
-      <p class="hero__sub">One owner. One set of hands on every car. Showroom-grade detailing, precision window tint, color-change wraps and paint protection film, booked online in a minute.</p>
+      <p class="hero__sub">One owner. One set of hands on every car. Showroom-grade detailing, precision window tint, color-change wraps and paint protection film, call or text to book.</p>
       <div class="hero__cta">
-        <a class="btn btn--film btn--lg magnetic" href="#book" data-cursor="Book"><span>Book an appointment</span></a>
-        <a class="btn btn--ghost btn--lg magnetic" href="#services" data-cursor="Explore"><span>See every service</span></a>
+        <a class="btn btn--film btn--lg magnetic" href="tel:+19149965146" data-cursor="Call"><span>Call (914) 996-5146</span></a><a class="btn btn--ghost btn--lg magnetic" href="sms:+19149965146" data-cursor="Text"><span>Text for a quote</span></a>
+        <a class="btn btn--ghost btn--lg magnetic hero__more" href="#services" data-cursor="Explore"><span>See every service</span></a>
       </div>
       <div class="hero__reviews">
         <a class="hero__rating mono" href="https://maps.google.com/?cid=3785545054160607995" target="_blank" rel="noopener"><span class="rv__stars" aria-hidden="true">★★★★★</span><b>5.0</b> · 34 Google reviews</a>
@@ -459,22 +459,22 @@
           <p class="tier__flag mono">MOST BOOKED</p>
           <p class="tier__name mono">DETAILING</p><p class="tier__price"><span class="tier__pre">from</span><span>$</span>149</p><p class="tier__desc">Inside and out. The car comes back better than new.</p>
           <ul><li>Foam + two-bucket hand wash</li><li>Clay + iron decontamination</li><li>Machine polish</li><li>Interior deep clean</li><li>Est. 2–4 hours</li></ul>
-          <a class="btn btn--film magnetic" href="#book" data-pkg="detailing"><span>Book detailing</span></a>
+          <div class="tier__cta"><a class="btn btn--film magnetic" href="tel:+19149965146" data-cursor="Call"><span>Call (914) 996-5146</span></a><a class="btn btn--ghost magnetic" href="sms:+19149965146" data-cursor="Text"><span>Text for a quote</span></a></div>
         </article>
         <article class="tier tilt">
           <p class="tier__name mono">WINDOW TINT</p><p class="tier__price"><span class="tier__pre">from</span><span>$</span>249</p><p class="tier__desc">Cooler cabin, more privacy, 99% UV blocked.</p>
           <ul><li>Ceramic film</li><li>Computer-cut patterns</li><li>5% to 70% VLT</li><li>Est. 2–3 hours</li></ul>
-          <a class="btn btn--ghost magnetic" href="#book" data-pkg="window-tint"><span>Book tint</span></a>
+          <div class="tier__cta"><a class="btn btn--film magnetic" href="tel:+19149965146" data-cursor="Call"><span>Call (914) 996-5146</span></a><a class="btn btn--ghost magnetic" href="sms:+19149965146" data-cursor="Text"><span>Text for a quote</span></a></div>
         </article>
         <article class="tier tilt">
           <p class="tier__name mono">VINYL WRAP</p><p class="tier__price"><span class="tier__pre">from</span><span>$</span>2,800</p><p class="tier__desc">A new color that protects the paint underneath.</p>
           <ul><li>Premium cast vinyl</li><li>Gloss, satin, matte, chrome</li><li>Chrome delete + accents</li><li>Est. 3–5 days</li></ul>
-          <a class="btn btn--ghost magnetic" href="#book" data-pkg="vinyl-wrap"><span>Book a drop-off</span></a>
+          <div class="tier__cta"><a class="btn btn--film magnetic" href="tel:+19149965146" data-cursor="Call"><span>Call (914) 996-5146</span></a><a class="btn btn--ghost magnetic" href="sms:+19149965146" data-cursor="Text"><span>Text for a quote</span></a></div>
         </article>
         <article class="tier tilt">
           <p class="tier__name mono">PPF</p><p class="tier__price"><span class="tier__pre">from</span><span>$</span>1,200</p><p class="tier__desc">Stops rock chips before they reach the paint.</p>
           <ul><li>Self-healing urethane</li><li>Front-end or full body</li><li>Optically clear</li><li>Est. 1–3 days</li></ul>
-          <a class="btn btn--ghost magnetic" href="#book" data-pkg="ppf"><span>Book a drop-off</span></a>
+          <div class="tier__cta"><a class="btn btn--film magnetic" href="tel:+19149965146" data-cursor="Call"><span>Call (914) 996-5146</span></a><a class="btn btn--ghost magnetic" href="sms:+19149965146" data-cursor="Text"><span>Text for a quote</span></a></div>
         </article>
       </div>
     </section>
@@ -535,7 +535,7 @@
         <div class="faq__item"><h3>What areas do you serve?</h3><p>The shop is at 131 Pearl St, Port Chester, NY 10573. Fuerza Autocare also serves [TOWNS].</p></div>
         <div class="faq__item"><h3>What window tint shades do you offer?</h3><p>Ceramic film from 5% to 70% VLT, computer-cut for clean edges with no bubbles. The sides, rear and windshield can each get their own shade.</p></div>
         <div class="faq__item"><h3>Is a vinyl wrap permanent?</h3><p>No. A vinyl wrap is fully reversible: it changes the color and protects the paint underneath, and it can be removed later.</p></div>
-        <div class="faq__item"><h3>Do I need an appointment?</h3><p>Yes, work is by appointment. Book online or call or text (914) 996-5146. Hours: [HOURS].</p></div>
+        <div class="faq__item"><h3>Do I need an appointment?</h3><p>Yes, work is by appointment. Call or text to book: (914) 996-5146. Hours: [HOURS].</p></div>
       </div>
     </section>
 
@@ -546,7 +546,7 @@
         <h2 class="block__title" data-split>Three steps to the reveal.</h2>
       </div>
       <ol class="flow">
-        <li><span class="flow__n">01</span><h3>Book online</h3><p>Pick your service and a time that fits. Each calendar only shows slots long enough for the job.</p></li>
+        <li><span class="flow__n">01</span><h3>Call or text</h3><p>Call or text to book. Tell me the car and the service, and I&#39;ll find a time that fits the job.</p></li>
         <li><span class="flow__n">02</span><h3>Inspection</h3><p>We walk the car together under the lights and agree on the plan and the price before I start.</p></li>
         <li><span class="flow__n">03</span><h3>The reveal</h3><p>Pick up a finished car, with care tips and photos of the work.</p></li>
       </ol>
@@ -558,7 +558,7 @@
         <p class="eyebrow mono">BOOKING</p>
         <h2 class="block__title" data-split>Let's get it clean.</h2>
         <figure class="rv rv--block"><span class="rv__stars" aria-label="5 out of 5 stars">★★★★★</span><blockquote>“The owner was extremely professional friendly and he took time to make sure that everything was done right he even picked up and dropped off my car.”</blockquote><figcaption class="mono">Monique T. · <a href="https://maps.google.com/?cid=3785545054160607995" target="_blank" rel="noopener">Google review</a></figcaption></figure>
-        <p class="block__lede">Each service has its own calendar with the right slot length, so you only see times that actually fit. Questions first? Text me.</p>
+        <p class="block__lede">Call or text to book. Tell me the car and what it needs, and I&#39;ll get back to you with a time and a price. Questions first? Text me.</p>
         <dl class="contact mono">
           <div><dt>TEXT / CALL</dt><dd><a href="tel:+19149965146">(914) 996-5146</a></dd></div>
           <div><dt>SHOP</dt><dd><a href="https://maps.google.com/?cid=3785545054160607995" target="_blank" rel="noopener">131 Pearl St, Port Chester, NY 10573</a></dd></div>
@@ -566,19 +566,12 @@
           <div><dt>HOURS</dt><dd>By appointment · [HOURS]</dd></div>
         </dl>
       </div>
-      <div class="cal">
-        <div class="cal__tabs" role="tablist" aria-label="Service">
-          <button class="chip" role="tab" data-tab="detailing">Detailing</button><button class="chip" role="tab" data-tab="window-tint">Window Tint</button><button class="chip" role="tab" data-tab="vinyl-wrap">Vinyl Wrap</button><button class="chip" role="tab" data-tab="ppf">PPF</button>
-        </div>
-        <div class="cal__frame" data-lenis-prevent>
-          <div id="calEmbed" class="cal__embed"></div>
-          <div class="cal__placeholder" id="calPlaceholder">
-            <p class="eyebrow mono">CAL.COM</p>
-            <p class="cal__ph-title">Your booking calendar goes here</p>
-            <p>Set your Cal.com username in <code>js/main.js</code> (<code>CAL_CONFIG</code>) and this panel becomes the live calendar for the selected service.</p>
-          </div>
-        </div>
-        <div class="cal__foot mono"><span>SELECTED · <b id="calSelected">Detailing · 240 min</b></span><a id="calLink" href="#book" target="_blank" rel="noopener">Open on Cal.com ↗</a></div>
+      <div class="reach">
+        <p class="eyebrow mono">CALL OR TEXT</p>
+        <p class="reach__title">Call or text to book.</p>
+        <p class="reach__num mono"><a href="tel:+19149965146">(914) 996-5146</a></p>
+        <div class="reach__cta"><a class="btn btn--film btn--lg magnetic" href="tel:+19149965146" data-cursor="Call"><span>Call (914) 996-5146</span></a><a class="btn btn--ghost btn--lg magnetic" href="sms:+19149965146" data-cursor="Text"><span>Text for a quote</span></a></div>
+        <p class="reach__note">Tell me the car, the service and when works for you. I reply to every text.</p>
       </div>
     </section>
 
@@ -590,6 +583,6 @@
   </div>
 </main>
 
-<script type="module" src="js/main.js?v=reg3"></script>
+<script type="module" src="js/main.js?v=call1"></script>
 </body>
 </html>

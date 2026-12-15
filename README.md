@@ -1,12 +1,12 @@
 # Fuerza Auto Care
 
-The Fuerza Auto Care site in Fuerza red and chrome. A black sports sedan in a dark detailing bay arrives, gets washed, steamed, tinted, wrapped and protected as you scroll. Every scene is a Higgsfield-generated clip exported to WebP frames and scrubbed by scroll on a pinned canvas. After that come paint correction, services, pricing, about, the finale and Cal.com booking with one calendar per service.
+The Fuerza Auto Care site in Fuerza red and chrome. A black sports sedan in a dark detailing bay arrives, gets washed, steamed, tinted, wrapped and protected as you scroll. Every scene is a Higgsfield-generated clip exported to WebP frames and scrubbed by scroll on a pinned canvas. After that come paint correction, services, pricing, about, the finale and a call / text booking section.
 
 Static site, no build step. Open it through any web server (or GitHub Pages). GSAP 3.12.5, ScrollTrigger and Lenis 1.1.13 are self-hosted in `js/vendor/`. Security headers (CSP etc.) are in `_headers`; `.assetsignore` keeps tooling and screenshots out of the deploy.
 
 ## Structure
 - `index.html`, `css/style.css` (shared engine), `css/fuerza.css` (Fuerza additions)
-- `js/main.js`: scroll choreography, tint/wrap pickers, HUD and Cal.com booking (`CAL_CONFIG`)
+- `js/main.js`: scroll choreography, tint/wrap pickers, HUD
 - `js/frames.js`: frame-sequence loader + canvas painter; `js/frames-manifest.js`: frame count per clip
 - `js/fx.js`: cursor and 2D interactive pieces
 - `assets/frames/<clip>/{desktop,mobile}/NNNN.webp`: 24 fps frames, 1600 px and 800 px (phones under 768 px get the 800 px set)
@@ -28,7 +28,7 @@ Static site, no build step. Open it through any web server (or GitHub Pages). GS
 - High-res slot: export a 16:9 still with the same framing as `assets/frames/arrival/desktop/0097.webp`, save it as `assets/hero/car-render.webp` and add `data-render="assets/hero/car-render.webp"` to the hero section. It shows at rest and hands off to the clip as you scroll. If the framing changes, rebuild the masks from the new image.
 
 ## Still placeholders
-- The Cal.com username goes in `CAL_CONFIG` in `js/main.js`. Event slugs: detailing, window-tint, vinyl-wrap-dropoff, ppf-dropoff.
+- Booking is by phone: every Call / Text button links to `tel:+19149965146` / `sms:+19149965146`. Change the number in `index.html` (buttons, `#book`, footer, FAQ and its JSON-LD).
 - Phone, email, area and hours are in `index.html` (`#book`). The Instagram, TikTok and Reviews links are in the footer.
 - Prices are carried over from the original Fuerza site.
 

@@ -18,20 +18,24 @@
 .about__copy > p:last-child { color: var(--muted); max-width: 56ch; }
 @media (max-width: 900px) { .about { grid-template-columns: minmax(0, 1fr); } }
 
-/* Cal.com booking */
-.cal { display: grid; gap: 16px; padding: clamp(18px, 2.4vw, 30px); border-radius: 26px; background: var(--ink-2); border: 1px solid var(--line); min-width: 0; }
-.cal__tabs { display: flex; flex-wrap: wrap; gap: 8px; }
-.cal__frame { position: relative; min-height: 460px; border-radius: 18px; overflow: auto; background: var(--ink); border: 1px solid var(--line); }
-.cal__embed { width: 100%; min-height: 460px; }
-.cal__placeholder { position: absolute; inset: 0; display: grid; align-content: center; justify-items: start; gap: 12px; padding: clamp(22px, 4vw, 48px);
-  background: radial-gradient(500px circle at 80% 20%, rgba(225,29,37,.16), transparent 60%), repeating-linear-gradient(90deg, transparent 0 63px, rgba(255,255,255,.035) 63px 64px), var(--ink); }
-.cal__placeholder[hidden] { display: none; }
-.cal__ph-title { font: 700 italic clamp(22px, 2.4vw, 32px)/1.1 var(--f-display); font-stretch: 125%; }
-.cal__placeholder p:last-child { color: var(--muted); max-width: 44ch; }
-.cal__placeholder code { font-family: var(--f-mono); font-size: .9em; color: var(--fg); }
-.cal__foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: 12px; color: var(--muted); letter-spacing: .1em; }
-.cal__foot b { color: var(--fg); font-weight: 500; }
-.cal__foot a { color: var(--cyan); text-decoration: none; }
+/* call / text booking panel (sits where the calendar was) */
+.reach { display: grid; align-content: center; justify-items: start; gap: 16px; padding: clamp(22px, 4vw, 48px); border-radius: 26px; min-width: 0; border: 1px solid var(--line);
+  background: radial-gradient(500px circle at 80% 20%, rgba(225,29,37,.16), transparent 60%), repeating-linear-gradient(90deg, transparent 0 63px, rgba(255,255,255,.035) 63px 64px), var(--ink-2); }
+.reach__title { font: 700 italic clamp(22px, 2.4vw, 32px)/1.1 var(--f-display); font-stretch: 125%; }
+.reach__num { font-size: clamp(20px, 2.2vw, 28px); letter-spacing: .04em; }
+.reach__num a { color: var(--fg); text-decoration: none; }
+.reach__cta, .tier__cta, .nav__cta { display: flex; flex-wrap: wrap; gap: 10px; }
+.tier__cta { align-self: flex-start; }
+.reach__note { color: var(--muted); max-width: 44ch; }
+/* phones: the call/text pair leaves the nav (as the old Book button did); the hero keeps one row of buttons
+   (Call + Text side by side) so the car keeps its room, and "See every service" waits in the menu */
+@media (max-width: 760px) {
+  .nav__cta { display: none; }
+  .hero__cta { flex-wrap: nowrap; gap: 8px; }
+  .hero__cta .btn--lg { --pad: 14px 12px; font-size: 13.5px; flex: 1 1 auto; justify-content: center; white-space: nowrap; }
+  .hero__cta .hero__more { display: none; }
+}
+@media (max-width: 360px) { .hero__cta .btn--lg { --pad: 12px 8px; font-size: 12.5px; } }
 .foot__big { font-size: clamp(64px, 15.5vw, 260px); padding-right: .12em; overflow: visible; white-space: nowrap; }
 .contact div { grid-template-columns: 112px 1fr; }
 /* Longer wash scene so the foam → rinse sequence scrolls slower (was 260vh) */
