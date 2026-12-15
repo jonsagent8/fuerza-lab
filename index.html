@@ -59,15 +59,26 @@
  "sameAs": [
   "https://maps.google.com/?cid=3785545054160607995"
  ],
- "openingHours": "[HOURS]",
  "areaServed": [
   {
    "@type": "City",
    "name": "Port Chester, NY"
   },
   {
+   "@type": "AdministrativeArea",
+   "name": "Westchester County, NY"
+  },
+  {
+   "@type": "AdministrativeArea",
+   "name": "Rockland County, NY"
+  },
+  {
+   "@type": "AdministrativeArea",
+   "name": "Fairfield County, CT"
+  },
+  {
    "@type": "City",
-   "name": "[TOWNS]"
+   "name": "New York City, NY"
   }
  ],
  "hasOfferCatalog": {
@@ -148,22 +159,6 @@
  "mainEntity": [
   {
    "@type": "Question",
-   "name": "How much does auto detailing cost in Port Chester?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "A full detail starts at [PRICE_DETAIL]. Window tint starts at [PRICE_TINT], paint protection film at [PRICE_PPF] and a full vinyl wrap at [PRICE_WRAP]. Ceramic coating is [PRICE_CERAMIC]. You get a firm price after a walk-around inspection, before any work starts."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "How long does ceramic coating last?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "[COATING_YEARS]. How long it lasts depends on the coating and how the car is washed. You get care tips at pickup."
-   }
-  },
-  {
-   "@type": "Question",
    "name": "How long does a detail take?",
    "acceptedAnswer": {
     "@type": "Answer",
@@ -172,10 +167,10 @@
   },
   {
    "@type": "Question",
-   "name": "What areas do you serve?",
+   "name": "Where are you located?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "The shop is at 131 Pearl St, Port Chester, NY 10573. Fuerza Autocare also serves [TOWNS]."
+    "text": "We're a shop at 131 Pearl St, Port Chester, NY 10573, not a mobile service. Customers drive in from all over Westchester, Rockland, Fairfield County CT and NYC."
    }
   },
   {
@@ -199,7 +194,7 @@
    "name": "Do I need an appointment?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes, work is by appointment. Call or text to book: (914) 996-5146. Hours: [HOURS]."
+    "text": "Yes, work is by appointment. Call or text to book: (914) 996-5146."
    }
   }
  ]
@@ -529,13 +524,15 @@
         <h2 class="block__title" data-split>Detailing questions, answered.</h2>
       </div>
       <div class="faq__list">
+        <!-- hidden until the real values are in (restore these two, and their FAQPage JSON-LD entries, together):
         <div class="faq__item"><h3>How much does auto detailing cost in Port Chester?</h3><p>A full detail starts at [PRICE_DETAIL]. Window tint starts at [PRICE_TINT], paint protection film at [PRICE_PPF] and a full vinyl wrap at [PRICE_WRAP]. Ceramic coating is [PRICE_CERAMIC]. You get a firm price after a walk-around inspection, before any work starts.</p></div>
         <div class="faq__item"><h3>How long does ceramic coating last?</h3><p>[COATING_YEARS]. How long it lasts depends on the coating and how the car is washed. You get care tips at pickup.</p></div>
+        -->
         <div class="faq__item"><h3>How long does a detail take?</h3><p>Most full details take 2 to 4 hours. Window tint takes 2 to 3 hours, paint protection film 1 to 3 days and a full vinyl wrap 3 to 5 days.</p></div>
-        <div class="faq__item"><h3>What areas do you serve?</h3><p>The shop is at 131 Pearl St, Port Chester, NY 10573. Fuerza Autocare also serves [TOWNS].</p></div>
+        <div class="faq__item"><h3>Where are you located?</h3><p>We're a shop at 131 Pearl St, Port Chester, NY 10573, not a mobile service. Customers drive in from all over Westchester, Rockland, Fairfield County CT and NYC.</p></div>
         <div class="faq__item"><h3>What window tint shades do you offer?</h3><p>Ceramic film from 5% to 70% VLT, computer-cut for clean edges with no bubbles. The sides, rear and windshield can each get their own shade.</p></div>
         <div class="faq__item"><h3>Is a vinyl wrap permanent?</h3><p>No. A vinyl wrap is fully reversible: it changes the color and protects the paint underneath, and it can be removed later.</p></div>
-        <div class="faq__item"><h3>Do I need an appointment?</h3><p>Yes, work is by appointment. Call or text to book: (914) 996-5146. Hours: [HOURS].</p></div>
+        <div class="faq__item"><h3>Do I need an appointment?</h3><p>Yes, work is by appointment. Call or text to book: (914) 996-5146.</p></div>
       </div>
     </section>
 
@@ -562,8 +559,8 @@
         <dl class="contact mono">
           <div><dt>TEXT / CALL</dt><dd><a href="tel:+19149965146">(914) 996-5146</a></dd></div>
           <div><dt>SHOP</dt><dd><a href="https://maps.google.com/?cid=3785545054160607995" target="_blank" rel="noopener">131 Pearl St, Port Chester, NY 10573</a></dd></div>
-          <div><dt>AREA</dt><dd>Shop &amp; mobile · Port Chester, [TOWNS]</dd></div>
-          <div><dt>HOURS</dt><dd>By appointment · [HOURS]</dd></div>
+          <div><dt>AREA</dt><dd>Shop in Port Chester, NY. Customers drive in from all over Westchester, Rockland, Fairfield County CT and NYC.</dd></div>
+          <div><dt>HOURS</dt><dd>By appointment</dd></div>
         </dl>
       </div>
       <div class="reach">

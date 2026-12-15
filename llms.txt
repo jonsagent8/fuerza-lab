@@ -7,18 +7,18 @@
 - Address: 131 Pearl St, Port Chester, NY 10573
 - Google Maps: https://maps.google.com/?cid=3785545054160607995
 - Website: https://fuerzaautocare.com/
-- Hours: by appointment, [HOURS]
+- Hours: by appointment
 
-## Service area
-Port Chester, NY and [TOWNS]. Shop and mobile service.
+## Location
+We're a shop at 131 Pearl St, Port Chester, NY 10573, not a mobile service. Customers drive in from all over Westchester, Rockland, Fairfield County CT and NYC.
 
 ## Services
-- Auto detailing: hand wash, decontamination, machine polish, interior deep clean. About 2–4 hours. From [PRICE_DETAIL].
+- Auto detailing: hand wash, decontamination, machine polish, interior deep clean. About 2–4 hours.
 - Interior detailing: hot-water extraction, steam, leather care, glass.
-- Ceramic coating: gloss, water beading, easier upkeep; added to any detail. [PRICE_CERAMIC]. Lasts [COATING_YEARS].
-- Window tint: computer-cut ceramic film, 5% to 70% VLT; sides, rear and windshield. About 2–3 hours. From [PRICE_TINT].
-- Vinyl wrap: full or partial color change, chrome delete, accents; fully reversible. About 3–5 days. From [PRICE_WRAP].
-- Paint protection film (PPF): self-healing urethane, front end, track pack or full body. About 1–3 days. From [PRICE_PPF].
+- Ceramic coating: gloss, water beading, easier upkeep; added to any detail.
+- Window tint: computer-cut ceramic film, 5% to 70% VLT; sides, rear and windshield. About 2–3 hours.
+- Vinyl wrap: full or partial color change, chrome delete, accents; fully reversible. About 3–5 days.
+- Paint protection film (PPF): self-healing urethane, front end, track pack or full body. About 1–3 days.
 - Paint correction: machine polishing to remove swirl marks and light scratches.
 
 ## Pages
